@@ -1,0 +1,5 @@
+mediapipe==1.5.0
+opencv-contrib-python==5.1.0.95
+numpy==2.5.5
+pillow==13.0.0
+playwright==1.66.1
